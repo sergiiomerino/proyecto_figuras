@@ -1,25 +1,30 @@
-from lib import cuadrado
-print("Proyecto Figuras")
-lado=4
-print(f"El area de un cuadrado de lado {lado}es : {cuadrado.get_area(lado)}")
-
-<<<<<<< HEAD
-"gg"
-from lib import cuadrado, triangulo, rectangulo
+from lib import circunferencia, cuadrado, rectangulo, triangulo
 
 print("Proyecto Figuras")
-print(cuadrado.get_identificador())
+
+# Cuadrado
 lado = 4
-print(f"El área de un {cuadrado.get_identificador()} de lado {lado} es: {cuadrado.get_area(lado)} y el perímetro es: {cuadrado.get_perimetro(lado)}")
+print(cuadrado.get_identificador())
+print(
+    f"El área de un {cuadrado.get_identificador()} de lado {lado} es: {cuadrado.get_area(lado)} y el perímetro es {cuadrado.get_perimetro(lado)}"
+)
 
+# Rectángulo
 base = 4
 altura = 2
+print(rectangulo.get_identificador())
+print(
+    f"El área de un {rectangulo.get_identificador()} de base {base} y altura {altura} es: {rectangulo.get_area(base, altura)} y el perímetro es {rectangulo.get_perimetro(base, altura)}"
+)
+
+# Triángulo
 print(triangulo.get_identificador())
-print(f"El área de un {triangulo.get_identificador()} de base {base} y altura {altura} es: {triangulo.get_area(base, altura)} y el perímetro es: {triangulo.get_perimetro(base, base, base)}")
+print(
+    f"El área de un {triangulo.get_identificador()} de base {base} y altura {altura} es: {triangulo.get_area(base, altura)} y el perímetro es {triangulo.get_perimetro(base, base, base)}"
+)
 
-print(rectangulo.get_identificador())4
-
-print(f"El área de un {rectangulo.get_identificador()} de base {base} y altura {altura} es: {rectangulo.get_area(base, altura)} y el perímetro es: {rectangulo.get_perimetro(base, altura)}")
-=======
-"gg"
->>>>>>> 5cc37b353656730a65c0c69a7679bf94177b8d43
+# Circunferencia
+radio = 5.0
+print(
+    f"El área de una circunferencia de radio {radio} es: {circunferencia.get_area(radio)}"
+)
