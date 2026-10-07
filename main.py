@@ -3,6 +3,7 @@ print("Proyecto Figuras")
 lado=4
 print(f"El area de un cuadrado de lado {lado}es : {cuadrado.get_area(lado)}")
 
+<<<<<<< HEAD
 "gg"
 from lib import cuadrado, triangulo, rectangulo
 
@@ -19,3 +20,6 @@ print(f"El área de un {triangulo.get_identificador()} de base {base} y altura {
 print(rectangulo.get_identificador())4
 
 print(f"El área de un {rectangulo.get_identificador()} de base {base} y altura {altura} es: {rectangulo.get_area(base, altura)} y el perímetro es: {rectangulo.get_perimetro(base, altura)}")
+=======
+"gg"
+>>>>>>> 5cc37b353656730a65c0c69a7679bf94177b8d43
